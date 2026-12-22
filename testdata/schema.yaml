@@ -1,0 +1,13 @@
+version: 1
+entities:
+  customers:
+    fields:
+      id:
+        type: string
+        primary: true
+        required: true
+      country:
+        type: iso_country_code
+        required: true
+      age:
+        type: int64
